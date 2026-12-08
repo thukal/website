@@ -655,9 +655,29 @@ a { color: inherit; text-decoration: none; }
 
 /* ── small screens ─────────────────────────────────────────────────────── */
 
-@media (max-width: 640px) {
-	.hero-field { width: 100%; opacity: .3; }
-	.nav a:not(.nav-cta):not(.nav-tel) { display: none; }
+/* With five text links the full phone number crowds the masthead on tablets,
+   so it shortens to "Call" well before the phone breakpoint. */
+@media (max-width: 960px) {
 	.nav-tel .tel-full { display: none; }
 	.nav-tel .tel-short { display: inline; }
 }
+
+@media (max-width: 640px) {
+	.hero-field { width: 100%; opacity: .3; }
+	.nav a:not(.nav-cta):not(.nav-tel) { display: none; }
+}
+
+/* ── what we build ─────────────────────────────────────────────────────── */
+
+/* Small label between the three offer cards and the proof list. The .caps
+   border-top below it carries the divider, so this stays type only. */
+.proof-head {
+	margin-top: clamp(2.25rem, 4vw, 3rem);
+	margin-bottom: 1rem;
+	font-size: .75rem;
+	font-weight: 600;
+	letter-spacing: .16em;
+	text-transform: uppercase;
+	color: var(--ink-3);
+}
+.proof-head + .caps { padding-top: 1.2rem; }
