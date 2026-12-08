@@ -681,3 +681,77 @@ a { color: inherit; text-decoration: none; }
 	color: var(--ink-3);
 }
 .proof-head + .caps { padding-top: 1.2rem; }
+
+/* ── section numbers ───────────────────────────────────────────────────── */
+
+.rail-num {
+	background: var(--grad);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+/* ── how we build ──────────────────────────────────────────────────────── */
+
+.steps {
+	counter-reset: step;
+	display: grid;
+	gap: 2rem 2.5rem;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+.steps li {
+	counter-increment: step;
+	display: grid;
+	gap: .5rem;
+	padding-top: 1.1rem;
+	border-top: 1px solid var(--line);
+}
+.steps li::before {
+	content: counter(step, decimal-leading-zero);
+	font-family: var(--display);
+	font-size: .875rem;
+	font-weight: 600;
+	color: var(--ink-3);
+}
+.steps h3 { font-size: 1.15rem; letter-spacing: -.02em; }
+.steps p { color: var(--ink-2); font-size: .9688rem; }
+
+/* ── flagship stat ─────────────────────────────────────────────────────── */
+
+.flagship-stat { font-size: 1.0625rem; color: var(--ink-2); }
+.flagship-stat strong {
+	font-family: var(--display);
+	font-size: 2rem;
+	font-weight: 600;
+	letter-spacing: -.03em;
+	color: var(--ink);
+	margin-right: .3rem;
+}
+
+/* ── faq ───────────────────────────────────────────────────────────────── */
+
+.faq { border-top: 1px solid var(--line); max-width: 46rem; }
+.qa { border-bottom: 1px solid var(--line); }
+.qa summary {
+	cursor: pointer;
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 1.15rem 0;
+	font-family: var(--display);
+	font-size: 1.0625rem;
+	font-weight: 500;
+	letter-spacing: -.015em;
+}
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after {
+	content: "+";
+	flex: none;
+	color: var(--ink-3);
+	transition: transform .2s ease;
+}
+.qa[open] summary::after { transform: rotate(45deg); }
+.qa p { padding-bottom: 1.25rem; color: var(--ink-2); max-width: 60ch; }
+
+.footer-about { max-width: 46ch; }
