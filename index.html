@@ -44,7 +44,13 @@
 		"telephone": "+91-70900-06577",
 		"slogan": "AI agents and apps for every business",
 		"description": "Thukal is an AI product company based in Salem, India. It builds AI agents and the apps around them for businesses of every kind: agents that take entries by voice, answer staff on WhatsApp and read the day's numbers back in plain language. It also builds and runs its own products for lending, healthcare, HR, retail and field service.",
-		"knowsAbout": ["AI agents", "Business automation", "Mobile apps", "Voice entry", "WhatsApp assistants"],
+		"knowsAbout": [
+			"AI agents",
+			"Business automation",
+			"Mobile apps",
+			"Voice entry",
+			"WhatsApp assistants"
+		],
 		"foundingDate": "2025",
 		"address": {
 			"@type": "PostalAddress",
@@ -62,10 +68,24 @@
 			},
 			{
 				"@type": "SoftwareApplication",
+				"name": "LocalPOS",
+				"url": "https://localpos.in",
+				"applicationCategory": "BusinessApplication",
+				"description": "POS and GST billing software with an AI voice assistant that reports sales, stock and dues, for shops, restaurants, jewellers, supermarkets and medical stores — barcode billing, stock, purchases, customer credit and multi-store reports."
+			},
+			{
+				"@type": "SoftwareApplication",
 				"name": "Manitham HRMS",
 				"url": "https://hrms.work",
 				"applicationCategory": "BusinessApplication",
 				"description": "Attendance, leave and payroll for Indian businesses, with PF, ESI and TDS compliance built in."
+			},
+			{
+				"@type": "SoftwareApplication",
+				"name": "Kannadi.AI",
+				"url": "https://kannadi.ai",
+				"applicationCategory": "BusinessApplication",
+				"description": "AI virtual try-on for fashion stores, saree and bridal showrooms, boutiques, jewellers and eyewear shops, through an in-store kiosk."
 			},
 			{
 				"@type": "SoftwareApplication",
@@ -76,21 +96,10 @@
 			},
 			{
 				"@type": "SoftwareApplication",
-				"name": "LocalPOS",
-				"applicationCategory": "BusinessApplication",
-				"description": "GST billing and point-of-sale software for Indian shops, distributors and small traders — counter billing, stock, e-invoicing and day-book."
-			},
-			{
-				"@type": "SoftwareApplication",
 				"name": "FSM Flow",
+				"url": "https://fsmflow.in",
 				"applicationCategory": "BusinessApplication",
-				"description": "Field service management and ERP for HVAC contractors and construction companies — job cards, technician dispatch and scheduling, AMC and maintenance contracts, site progress, materials, subcontractor bills and estimates."
-			},
-			{
-				"@type": "SoftwareApplication",
-				"name": "Kannadi.AI",
-				"applicationCategory": "BusinessApplication",
-				"description": "An AI mirror for retail: customers see how a product looks on them in seconds."
+				"description": "Field service management for HVAC and AC service teams, and for CCTV, solar and construction businesses — CRM, quotations, work orders, technician app, AMC and warranty, inventory and invoicing."
 			}
 		]
 	}
@@ -113,7 +122,7 @@
    "name": "Can you build an agent for a business you haven't worked with before?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. So far we've built for lenders, hospitals, labs, shops and contractors, but the starting point is always the same: tell us how the work happens today, and we'll show you which part of it an agent can take over."
+    "text": "Yes. So far we've built for lenders and chit funds, shops and restaurants, hospitals and labs, fashion stores and service contractors, but the starting point is always the same: tell us how the work happens today, and we'll show you which part of it an agent can take over."
    }
   },
   {
@@ -228,7 +237,7 @@
 					</li>
 					<li class="card">
 						<h3>For any business</h3>
-						<p>Lenders, hospitals, labs, shops and contractors so far. If your business runs on a notebook, a spreadsheet or six WhatsApp groups, there is an agent in it. Tell us how you work today and we'll build it.</p>
+						<p>Lenders and chit funds, shops and restaurants, hospitals and labs, fashion stores and service contractors so far. If your business runs on a notebook, a spreadsheet or six WhatsApp groups, there is an agent in it. Tell us how you work today and we'll build it.</p>
 						<a class="card-link" href="mailto:hello@thukal.in?subject=An%20AI%20agent%20for%20our%20business">Tell us what to build</a>
 					</li>
 				</ul>
@@ -237,6 +246,7 @@
 				<ul class="caps">
 					<li>Voice entry for collection agents, in regional languages — Vasool</li>
 					<li>AI credit scoring before a loan goes out — Vasool</li>
+					<li>A voice assistant that tells a shop owner the day's sales, stock and dues — LocalPOS</li>
 					<li>A WhatsApp assistant that answers staff questions for HR — Manitham HRMS</li>
 					<li>KK AI, answering questions about the hospital's day — Nalam</li>
 					<li>An AI mirror that shows a customer the product on them — Kannadi.AI</li>
@@ -283,15 +293,15 @@
 		</div>
 	</section>
 
-	<!-- ───────────────────────────  FLAGSHIP  ─────────────────────────── -->
-	<section class="band band-mist" id="vasool">
+	<!-- ───────────────────────────  FLAGSHIPS  ─────────────────────────── -->
+	<section class="band band-mist" id="flagships">
 		<div class="band-inner">
 			<div class="rail">
-				<h2 class="rail-label"><span class="rail-num">03</span> / Our flagship</h2>
-				<p class="rail-note">Collections as they actually happen — at the door.</p>
+				<h2 class="rail-label"><span class="rail-num">03</span> / Our flagships</h2>
+				<p class="rail-note">Collections at the door, and billing at the counter.</p>
 			</div>
 			<div class="col">
-				<div class="flagship">
+				<div class="flagship" id="vasool">
 					<div class="flagship-copy">
 						<h3 class="flagship-name">Vasool</h3>
 						<p class="flagship-lede">
@@ -326,6 +336,40 @@
 					<!-- Product shot goes here. Swap this comment for:
 					     <div class="shot"><img src="images/vasool-app.png" alt="The Vasool collection screen, showing a route's customers for the day" width="520" height="640"></div> -->
 				</div>
+
+				<div class="flagship" id="localpos">
+					<div class="flagship-copy">
+						<h3 class="flagship-name">LocalPOS</h3>
+						<p class="flagship-lede">
+							Billing software with an AI that talks back. Ask it how the shop
+							did today, what's selling or who still owes you, and it tells you
+							by voice. Underneath, the counter work is fast: GST invoices in
+							seconds, barcodes scanned, stock that updates as you sell.
+						</p>
+
+						<ul class="caps">
+							<li>AI voice assistant: ask about sales, stock and dues, hear the answer</li>
+							<li>POS and GST billing, with the tax split worked out on every bill</li>
+							<li>Barcode billing — scan an item, get a bill line</li>
+							<li>Stock, purchases, supplier bills and returns</li>
+							<li>Customer credit: who paid, who owes, what is due</li>
+							<li>Every branch from one login, with clear daily reports</li>
+						</ul>
+
+						<p class="flagship-stat"><strong>10+</strong> stores chose LocalPOS for its AI voice assistant.</p>
+
+						<p class="flagship-who">
+							Built around how each business bills — retail shops and boutiques,
+							restaurants, jewellers, supermarkets and medical stores — in India,
+							and in Sri Lanka, Singapore, Malaysia, South Africa and Nigeria.
+						</p>
+
+						<div class="flagship-actions">
+							<a class="btn" href="https://localpos.in">localpos.in</a>
+							<a class="btn-quiet" href="mailto:hello@thukal.in?subject=LocalPOS%20demo">Book a demo</a>
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 	</section>
@@ -336,42 +380,35 @@
 			<div class="rail">
 				<h2 class="rail-label"><span class="rail-num">04</span> / Also ours</h2>
 				<p class="rail-note">
-					Built and run by the same team — HRMS and payroll, hospital and lab
-					management, GST billing, field service for HVAC and construction,
-					and AI for retail.
+					Built and run by the same team — HRMS and payroll, AI try-on for
+					retail, hospital and lab management, and field service.
 				</p>
 			</div>
 			<div class="col">
 				<ul class="work">
 					<li class="card">
-						<span class="tag tag-product">Our product</span>
+						<span class="tag tag-product">Live</span>
 						<h3>Manitham HRMS</h3>
 						<p>Nine modules covering employees, attendance, leave, payroll and records. Punches arrive by biometric device, GPS or browser; payroll works out PF, ESI and TDS, with every line explaining its own arithmetic. A WhatsApp assistant answers the questions staff would otherwise ask HR. Month-end is generate, lock, pay.</p>
 						<a class="card-link" href="https://hrms.work">hrms.work</a>
 					</li>
 					<li class="card">
-						<span class="tag tag-product">Our product</span>
+						<span class="tag tag-product">Live</span>
+						<h3>Kannadi.AI</h3>
+						<p>AI virtual try-on for fashion stores, saree and bridal showrooms, boutiques, jewellers and eyewear shops. A shopper steps up to a kiosk, picks an outfit from the rail — or scans one, or uploads a photo — and sees it on themselves in seconds. <span lang="ta">கண்ணாடி</span> is Tamil for mirror.</p>
+						<a class="card-link" href="https://kannadi.ai">kannadi.ai</a>
+					</li>
+					<li class="card">
+						<span class="tag tag-product">Live</span>
 						<h3>Nalam</h3>
 						<p>One platform, three systems — hospital, laboratory and clinic. A patient goes from registration to discharge without paper: appointments and doctor availability, test orders and sample tracking, pharmacy stock with expiry, itemised bills and insurance claims. Lab instruments report into it directly, and KK AI answers questions about the day in plain language.</p>
 						<a class="card-link" href="https://nalam.care">nalam.care</a>
 					</li>
 					<li class="card">
-						<span class="tag tag-soon">Launching soon</span>
-						<h3>LocalPOS</h3>
-						<p>GST billing and point of sale for the shop counter — invoices and e-invoicing, stock with batch and expiry, customer credit, and a day-book that closes itself. For shops, distributors and small traders running billing out of a notebook or a spreadsheet today.</p>
-						<p class="card-note">localpos.in — not open yet. <a href="mailto:hello@thukal.in?subject=LocalPOS%20early%20access">Ask to see it early</a></p>
-					</li>
-					<li class="card">
-						<span class="tag tag-soon">Launching soon</span>
+						<span class="tag tag-product">Live</span>
 						<h3>FSM Flow</h3>
-						<p>Field service management and ERP for HVAC contractors and construction firms. Enquiry to estimate to job card; technicians dispatched by route and skill; AMC and maintenance contracts that renew on their own; site progress, materials, subcontractor bills and retention — in one system instead of six WhatsApp groups. Built for small and mid-sized companies, not an enterprise rollout.</p>
-						<p class="card-note">fsmflow.in — not open yet. <a href="mailto:hello@thukal.in?subject=FSM%20Flow%20early%20access">Ask to see it early</a></p>
-					</li>
-					<li class="card">
-						<span class="tag tag-soon">Launching soon</span>
-						<h3>Kannadi.AI</h3>
-						<p>An AI mirror for retail. A customer photographs a product and themselves on the shop's tablet, and sees how it looks on them in seconds. <span lang="ta">கண்ணாடி</span> is Tamil for mirror.</p>
-						<p class="card-note">Not open yet — <a href="mailto:hello@thukal.in?subject=Kannadi.AI">ask to see it early</a></p>
+						<p>Field service management for HVAC and AC service teams, and for CCTV, solar and construction businesses. Leads to quotation to work order; technicians scheduled and sent out with jobs, checklists, photos and sign-off on their phone; AMC and warranty reminders, van stock and spare parts, invoices and payment follow-up — in one system instead of six WhatsApp groups.</p>
+						<a class="card-link" href="https://fsmflow.in">fsmflow.in</a>
 					</li>
 				</ul>
 			</div>
@@ -449,7 +486,7 @@
 					</details>
 					<details class="qa">
 						<summary>Can you build an agent for a business you haven't worked with before?</summary>
-						<p>Yes. So far we've built for lenders, hospitals, labs, shops and contractors, but the starting point is always the same: tell us how the work happens today, and we'll show you which part of it an agent can take over.</p>
+						<p>Yes. So far we've built for lenders and chit funds, shops and restaurants, hospitals and labs, fashion stores and service contractors, but the starting point is always the same: tell us how the work happens today, and we'll show you which part of it an agent can take over.</p>
 					</details>
 					<details class="qa">
 						<summary>Does it work in Tamil and other Indian languages?</summary>
@@ -521,11 +558,11 @@
 		<nav class="footer-col" aria-label="Products">
 			<p class="footer-head">Products</p>
 			<a href="https://vasool.app">Vasool</a>
-			<a href="https://nalam.care">Nalam</a>
+			<a href="https://localpos.in">LocalPOS</a>
 			<a href="https://hrms.work">Manitham HRMS</a>
-			<span>LocalPOS — soon</span>
-			<span>FSM Flow — soon</span>
-			<span>Kannadi.AI — soon</span>
+			<a href="https://kannadi.ai">Kannadi.AI</a>
+			<a href="https://nalam.care">Nalam</a>
+			<a href="https://fsmflow.in">FSM Flow</a>
 		</nav>
 
 		<div class="footer-col">
